@@ -4,8 +4,8 @@
 
 ### Sai Teja · `@tejalogs`
 
-**AI Content Strategist & Growth Architect**
-Sai Teja (online as tejalogs) is an AI content strategist and growth marketer in Vijayawada, India, and the founder of [The Social Algorithm](https://www.thesocialalgorithm.work).
+**Head of Growth Marketing**
+Sai Teja (online as tejalogs) is a Head of Growth Marketing and AI content strategist in Vijayawada, India, and the founder of [The Social Algorithm](https://www.thesocialalgorithm.work) (thesocialalgorithm.work).
 [Who is tejalogs?](https://www.thesocialalgorithm.work/tejalogs)
 
 </div>
